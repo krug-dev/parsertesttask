@@ -1,0 +1,86 @@
+﻿[
+  {
+    "name": "Молоко 3.2% 1л",
+    "price": 89.9,
+    "url": "https://kuper.ru/product/000000",
+    "category": "Молочные продукты"
+  },
+  {
+    "name": "Кефир 1% 900г",
+    "price": 79.9,
+    "url": "https://kuper.ru/product/000001",
+    "category": "Молочные продукты"
+  },
+  {
+    "name": "Творог 5% 400г",
+    "price": 129.9,
+    "url": "https://kuper.ru/product/000002",
+    "category": "Молочные продукты"
+  },
+  {
+    "name": "Сметана 15% 300г",
+    "price": 99.9,
+    "url": "https://kuper.ru/product/000003",
+    "category": "Молочные продукты"
+  },
+  {
+    "name": "Йогурт клубничный 150г",
+    "price": 49.9,
+    "url": "https://kuper.ru/product/000004",
+    "category": "Молочные продукты"
+  },
+  {
+    "name": "Сыр российский 50% 400г",
+    "price": 249.9,
+    "url": "https://kuper.ru/product/000005",
+    "category": "Молочные продукты"
+  },
+  {
+    "name": "Масло сливочное 82% 180г",
+    "price": 159.9,
+    "url": "https://kuper.ru/product/000006",
+    "category": "Молочные продукты"
+  },
+  {
+    "name": "Хлеб белый нарезной 400г",
+    "price": 45.9,
+    "url": "https://kuper.ru/product/000010",
+    "category": "Хлеб и выпечка"
+  },
+  {
+    "name": "Батон нарезной 350г",
+    "price": 39.9,
+    "url": "https://kuper.ru/product/000011",
+    "category": "Хлеб и выпечка"
+  },
+  {
+    "name": "Булочка сдобная 100г",
+    "price": 29.9,
+    "url": "https://kuper.ru/product/000012",
+    "category": "Хлеб и выпечка"
+  },
+  {
+    "name": "Хлеб ржаной 500г",
+    "price": 52.9,
+    "url": "https://kuper.ru/product/000013",
+    "category": "Хлеб и выпечка"
+  },
+  {
+    "name": "Пирожок с капустой 100г",
+    "price": 35.9,
+    "url": "https://kuper.ru/product/000014",
+    "category": "Хлеб и выпечка"
+  },
+  {
+    "name": "Лаваш тонкий 250г",
+    "price": 69.9,
+    "url": "https://kuper.ru/product/000015",
+    "category": "Хлеб и выпечка"
+  },
+  {
+    "name": "Багет французский 200г",
+    "price": 59.9,
+    "url": "https://kuper.ru/product/000016",
+    "category": "Хлеб и выпечка"
+  }
+]
